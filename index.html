@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Monthsary 💌</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <h1 class="upper-left">I love you, it’s not much, but I hope you like it!</h1>
+
+  <div class="content-wrapper">
+    <!-- Photo Carousel -->
+    <div class="photo-carousel">
+      <img src="a.jpg" class="active">
+      <img src="d.jpg">
+      <img src="e.jpg">
+      <img src="l.jpg">
+      <img src="k.jpg">
+      <img src="w.jpg">
+      <img src="y.jpg">
+    </div>
+
+    <!-- Card Section -->
+    <div class="card-area">
+      <div class="tulip">
+        <div class="stem"></div>
+        <div class="flower">🌷</div>
+      </div>
+
+      <div class="flower-bg">🌸</div>
+
+      <input type="checkbox" id="open-card">
+
+      <div class="card">
+        <label for="open-card" class="front"></label>
+
+        <div class="inside">
+          <div class="message-box">
+            <p>
+              Hi, baby. It’s been a month since we got together, and I just want to say how grateful and happy I am
+              to have you in my life. You make me feel loved, appreciated, seen, and heard — and that means so much to me.
+              
+              I love you so much, bae. Sana walang magbago sa atin.
+              
+              Happy Monthsary! 💖
+              
+              With all my love,
+              
+              — your sugarplum, honeybunch, cutiepie, labibdabs, and sweetpea.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Background Music -->
+  <audio id="bgMusic" src="niki.mp3" loop></audio>
+
+  <!-- Unlock Screen -->
+  <div class="auth-container" id="auth">
+    <div class="auth-box">
+      <h2>Happy Monthsary! Buldak 💘</h2>
+      <p>HINT: kung kelan tayo naging isa hashsshash</p>
+      <input type="number" id="authInput" placeholder="DDMMYYYY">
+      <button id="authButton">Unlock</button>
+      <p id="authError" class="error-msg"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
